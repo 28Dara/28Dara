@@ -35,5 +35,6 @@ Graphic designer turned web developer. I build interfaces with React and TypeScr
 ## Contact
 
 Email: dara.esra28@gmail.com
+
 [LinkedIn](https://www.linkedin.com/in/victor-rangel-995326228/)
 
